@@ -1,0 +1,26 @@
+2026-03-27 22:02:23,612 [INFO] === Job started ===
+2026-03-27 22:02:23,612 [INFO] Loading config from: config.yaml
+2026-03-27 22:02:23,614 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-27 22:02:23,642 [INFO] Random seed set to 42
+2026-03-27 22:02:23,642 [INFO] Loading dataset from: data.csv
+2026-03-27 22:02:23,662 [INFO] Loaded 10000 rows from dataset.
+2026-03-27 22:02:23,664 [INFO] Computing rolling mean with window=5.
+2026-03-27 22:02:23,724 [INFO] Rolling mean computation complete.
+2026-03-27 22:02:23,725 [INFO] Generating binary signals.
+2026-03-27 22:02:23,726 [INFO] Signal generation complete.
+2026-03-27 22:02:23,727 [INFO] Metrics — rows_processed=9996, signal_rate=0.5093, latency_ms=114
+2026-03-27 22:02:23,727 [INFO] Metrics written to: metrics.json
+2026-03-27 22:02:23,727 [INFO] === Job completed successfully ===
+2026-03-27 22:10:01,674 [INFO] === Job started ===
+2026-03-27 22:10:01,674 [INFO] Loading config from: config.yaml
+2026-03-27 22:10:01,675 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-27 22:10:01,695 [INFO] Random seed set to 42
+2026-03-27 22:10:01,696 [INFO] Loading dataset from: data.csv
+2026-03-27 22:10:01,747 [INFO] Loaded 10000 rows from dataset.
+2026-03-27 22:10:01,749 [INFO] Computing rolling mean with window=5.
+2026-03-27 22:10:01,774 [INFO] Rolling mean computation complete.
+2026-03-27 22:10:01,774 [INFO] Generating binary signals.
+2026-03-27 22:10:01,775 [INFO] Signal generation complete.
+2026-03-27 22:10:01,775 [INFO] Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=100
+2026-03-27 22:10:01,775 [INFO] Metrics written to: metrics.json
+2026-03-27 22:10:01,775 [INFO] === Job completed successfully ===
